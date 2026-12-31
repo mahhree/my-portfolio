@@ -46,22 +46,47 @@ export const SKILL_COLORS = [
   '#ededed',
 ];
 
-export const skills = [
-  { img: cake, name: 'React & Next.js' },
-  { img: hot, name: 'Angular' },
-  { img: coffeeBean, name: 'TypeScript & JavaScript' },
-  { img: muffin, name: 'Node.js' },
-  { img: iced, name: 'Python & FastAPI' },
-  { img: utensils, name: 'Java & SQL' },
-  { img: frap, name: 'HTML, CSS & Tailwind' },
-  { img: toGo, name: 'RESTful APIs' },
-  { img: whippedCream, name: 'Git & Bitbucket' },
-  { img: tea, name: 'GitHub Actions & Vercel' },
-  { img: cake, name: 'Docker & Kubernetes' },
-  { img: coffeeBean, name: 'Grafana' },
-  { img: muffin, name: 'Jira & Confluence' },
-  { img: tea, name: 'Agile / Scrum' },
-  { img: hot, name: 'Claude' },
+export const skillGroups = [
+  {
+    title: 'Languages',
+    skills: [
+      { img: cake, name: 'TypeScript' },
+      { img: coffeeBean, name: 'JavaScript' },
+      { img: muffin, name: 'Python' },
+      { img: tea, name: 'Java' },
+      { img: utensils, name: 'SQL' },
+      { img: whippedCream, name: 'HTML' },
+      { img: hot, name: 'CSS' },
+    ],
+  },
+  {
+    title: 'Frameworks and APIs',
+    skills: [
+      { img: iced, name: 'Node.js' },
+      { img: frap, name: 'React' },
+      { img: toGo, name: 'Next.js' },
+      { img: cake, name: 'Angular' },
+      { img: coffeeBean, name: 'FastAPI' },
+      { img: muffin, name: 'Tailwind CSS' },
+      { img: tea, name: 'RESTful APIs' },
+    ],
+  },
+  {
+    title: 'Tools and practices',
+    skills: [
+      { img: utensils, name: 'Git' },
+      { img: whippedCream, name: 'Bitbucket' },
+      { img: hot, name: 'GitHub Actions' },
+      { img: iced, name: 'Vercel' },
+      { img: frap, name: 'Docker' },
+      { img: toGo, name: 'Kubernetes' },
+      { img: cake, name: 'Grafana' },
+      { img: coffeeBean, name: 'Jira' },
+      { img: muffin, name: 'Confluence' },
+      { img: tea, name: 'Agile / Scrum' },
+      { img: utensils, name: 'Claude' },
+    ],
+  },
 ];
 
 export const experience = [
