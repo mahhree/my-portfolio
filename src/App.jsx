@@ -6,6 +6,7 @@ import NavBar   from './components/NavBar';
 import Toast    from './components/Toast';
 import Hero     from './components/Hero';
 import Skills   from './components/Skills';
+import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Work     from './components/Work';
 import Resume   from './components/Resume';
@@ -68,6 +69,11 @@ const App = () => {
       <Skills
         activeSkills={activeSkills}
         onToggleSkill={toggleSkill}
+      />
+
+      <Experience
+        addedProjects={addedProjects}
+        onAddProject={addProject}
       />
 
       <Projects

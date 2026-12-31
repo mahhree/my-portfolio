@@ -56,27 +56,59 @@ export const skills = [
 
 ];
 
+export const experience = [
+  {
+    company: 'Premier America Credit Union',
+    role: 'Software Engineer',
+    dates: 'May 2024 - October 2026',
+    items: [
+      {
+        img: hot,
+        bg: '#B79FDB',
+        title: 'Check Hold System',
+        subtitle: 'Angular · TypeScript · Node.js',
+        desc: 'Developed an automated check deposit hold system integrated directly with the core banking system, reducing fraud by ~70% and eliminating the manual internal work.',
+      },
+      {
+        img: iced,
+        bg: '#A9C97C',
+        title: 'Digital Banking Platform',
+        subtitle: 'Angular · TypeScript · Node.js',
+        desc: 'Rebuilt and launched a full digital account opening and online banking experience, reducing manual internal workflows by ~50%.',
+      },
+      {
+        img: frap,
+        bg: '#D9BC98',
+        title: 'ACH & Remote Deposit',
+        subtitle: 'React · Python · RESTful APIs',
+        desc: 'Built ACH enrollment and remote deposit capture for business members from the ground up, designing secure RESTful APIs and integrating third-party platforms.',
+      },
+    ],
+  },
+  {
+    company: 'Santa Barbara Public Defenders',
+    role: 'Software Engineer Intern',
+    dates: 'August 2022 - May 2023',
+    items: [
+      {
+        img: tea,
+        bg: '#8dcce1',
+        title: 'IT Ticketing System',
+        subtitle: 'Microsoft PowerApps',
+        desc: 'Built an internal ticketing system the IT department used to track and resolve issues, and set up version control practices so a large team could work on the same code.',
+      },
+    ],
+  },
+];
+
+// The carousel opens on the second project.
 export const projects = [
   {
-    img: frap,
-    bg: '#C8A882',
-    title: 'ACH & Remote Deposit',
-    subtitle: 'React · Python · RESTful APIs',
-    desc: 'Built ACH enrollment and remote deposit capture for business members from the ground up, designing secure RESTful APIs and integrating third-party platforms.',
-  },
-  {
-    img: hot,
-    bg: '#9B7CC8',
-    title: 'Remote Deposit Holds System',
-    subtitle: 'Angular · TypeScript · Node.js ',
-    desc: 'Developed an automated check deposit hold system integrated directly with the core banking system, reducing fraud by ~70% and eliminating the manual internal work.',
-  },
-  {
-    img: iced,
-    bg: '#8BAF5A',
-    title: 'Digital Banking Platform',
-    subtitle: 'Angular · Node.js · TypeScript',
-    desc: 'Rebuilt and launched a full digital account opening and online banking experience. Reduced manual internal workflows by approximately 50% across the organization.',
+    img: coffeeBean,
+    bg: '#E0B45C',
+    title: 'Stray Cafe',
+    subtitle: 'Godot · GDScript · Blender · Python',
+    desc: 'A 3D cafe game in progress. Building a playable prototype with an autonomous cat character and a coffee-making mechanic.',
   },
   {
     img: muffin,
@@ -84,13 +116,6 @@ export const projects = [
     title: 'Cardberry',
     subtitle: 'Python · FastAPI · SQLite · HTMX',
     desc: 'Built a live web platform that tracks trading card inventory, sales, trades, and profit with current market prices. Phone scanning pages turn card photos into sales and trades to review.',
-  },
-  {
-    img: coffeeBean,
-    bg: '#E0B45C',
-    title: 'Stray Cafe',
-    subtitle: 'Godot · GDScript · Blender · Python',
-    desc: 'A 3D cafe game in progress. Building a playable prototype with an autonomous cat character and a coffee-making mechanic.',
   },
   {
     img: toGo,

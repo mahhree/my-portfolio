@@ -23,27 +23,13 @@ const Work = ({ onAddItem }) => {
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 22, fontSize: 15, lineHeight: 1.8, color: '#5C3D2E' }}>
         <p>
-          I am a full-stack software engineer. From May 2024 to October 2026 I worked at Premier America
-          Credit Union on a digital banking platform used by real members every day. I worked in two-week
-          Agile sprints across the entire stack, collaborating with product owners, designers, and
-          operations teams to take features from requirements all the way through to production.
+          I am a full-stack software engineer who takes features from requirements all the way through to
+          production, working closely with product owners, designers, QA, and operations teams. Most
+          recently I worked on a digital banking platform used by real credit union members every day.
         </p>
         <p>
-          In that role I used React, Angular, TypeScript, Node.js, and Python to deliver features that
-          directly improved business outcomes. I built ACH enrollment and remote deposit capture for
-          business members from the ground up, designing secure RESTful APIs and integrating third-party
-          platforms using React and Python. As the platform evolved, I rebuilt those features in Angular
-          with Node.js as part of a larger initiative to launch a new digital account opening and online
-          banking experience. That rebuild also included developing an automated check deposit hold system
-          through a direct integration with our core banking system, which reduced fraud by approximately
-          70% and eliminated the manual internal work. Across both efforts I coordinated with multiple
-          departments to gather requirements, resolve bugs, and streamline internal workflows by
-          approximately 50%.
-        </p>
-        <p>
-          Outside of work I built Cardberry, a live web platform for tracking trading card inventory and
-          sales, and I am making Stray Cafe, a 3D cafe game in Godot. I am also working through a C++
-          project to sharpen my systems-level programming knowledge. I am always looking for the next
+          Outside of work I build my own projects, like Cardberry and Stray Cafe, and I am working through
+          a C++ project to sharpen my systems-level programming knowledge. I am always looking for the next
           challenge that pushes me to think at a larger scale.
         </p>
       </div>

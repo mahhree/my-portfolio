@@ -169,3 +169,34 @@ a {
 #projects > div > div {
   max-width: 100% !important;
 }
+
+/* WORK EXPERIENCE MOBILE */
+@media (max-width: 768px) {
+  #experience {
+    padding: 32px 24px !important;
+  }
+
+  #experience .job-card {
+    padding: 24px 20px !important;
+  }
+
+  #experience .job-header {
+    flex-direction: column;
+    gap: 6px !important;
+  }
+
+  #experience .job-item {
+    flex-wrap: wrap;
+    align-items: flex-start !important;
+    gap: 14px !important;
+  }
+
+  #experience .job-item > div:nth-child(2) {
+    flex: 1 1 calc(100% - 74px) !important;
+    min-width: 0;
+  }
+
+  #experience .job-item button {
+    width: 100%;
+  }
+}
