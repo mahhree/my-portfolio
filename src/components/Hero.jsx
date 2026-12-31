@@ -24,7 +24,7 @@ const socialLinks = [
   {
     label: 'Email Me',
     price: PRICES.email,
-    href: 'mailto:mariekaribyan@email.com',
+    href: 'mailto:mariekaribyan@gmail.com',
     icon: (
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5EFE6" strokeWidth="2">
         <rect x="2" y="4" width="20" height="16" rx="2" />
@@ -55,14 +55,14 @@ const Hero = ({ onAddItem }) => {
           Marie Karibyan
         </h1>
         <p style={{ fontSize: 12, color: '#9B7B5A', marginBottom: 16, fontStyle: 'italic' }}>
-          Full-Stack Software Engineer · Premier America Credit Union
+          Full-Stack Software Engineer · Burbank, CA
         </p>
         <p style={{ fontSize: 15, lineHeight: 1.7, color: '#5C3D2E', marginBottom: 28 }}>
           Welcome to my "coffee shop" portfolio. Look around and "shop" for what you love in a developer.
           I work across React, Angular, Node.js, TypeScript, and Python. I'm always working on something new.
         </p>
         <a
-          href="mailto:marie@email.com"
+          href="mailto:mariekaribyan@gmail.com"
           onClick={() => onAddItem("Let's Connect (Email)", PRICES.connect)}
           style={{
             background: '#2C1A0E',

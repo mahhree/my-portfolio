@@ -69,7 +69,7 @@ export const projects = [
     bg: '#9B7CC8',
     title: 'Remote Deposit Holds System',
     subtitle: 'Angular · TypeScript · Node.js ',
-    desc: 'Developed an automated check deposit hold system integrated directly with the core banking system, reducing fraud by ~70% and cutting manual work by ~40%.',
+    desc: 'Developed an automated check deposit hold system integrated directly with the core banking system, reducing fraud by ~70% and eliminating the manual internal work.',
   },
   {
     img: iced,
@@ -77,6 +77,20 @@ export const projects = [
     title: 'Digital Banking Platform',
     subtitle: 'Angular · Node.js · TypeScript',
     desc: 'Rebuilt and launched a full digital account opening and online banking experience. Reduced manual internal workflows by approximately 50% across the organization.',
+  },
+  {
+    img: muffin,
+    bg: '#D98C9A',
+    title: 'Cardberry',
+    subtitle: 'Python · FastAPI · SQLite · HTMX',
+    desc: 'Built a live web platform that tracks trading card inventory, sales, trades, and profit with current market prices. Phone scanning pages turn card photos into sales and trades to review.',
+  },
+  {
+    img: coffeeBean,
+    bg: '#E0B45C',
+    title: 'Stray Cafe',
+    subtitle: 'Godot · GDScript · Blender · Python',
+    desc: 'A 3D cafe game in progress. Building a playable prototype with an autonomous cat character and a coffee-making mechanic.',
   },
   {
     img: toGo,
