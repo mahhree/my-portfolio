@@ -104,18 +104,25 @@ export const experience = [
 // The carousel opens on the second project.
 export const projects = [
   {
-    img: coffeeBean,
-    bg: '#E0B45C',
-    title: 'Stray Cafe',
-    subtitle: 'Godot · GDScript · Blender · Python',
-    desc: 'A 3D cafe game in progress. Building a playable prototype with an autonomous cat character and a coffee-making mechanic.',
-  },
-  {
     img: muffin,
     bg: '#D98C9A',
     title: 'Cardberry',
     subtitle: 'Python · FastAPI · SQLite · HTMX',
     desc: 'Built a live web platform that tracks trading card inventory, sales, trades, and profit with current market prices. Phone scanning pages turn card photos into sales and trades to review.',
+  },
+  {
+    img: cake,
+    bg: '#8FC7B5',
+    title: 'Client Website & Admin Dashboard',
+    subtitle: 'Next.js · React · TypeScript · Tailwind CSS',
+    desc: 'Built a searchable inventory site for a trading card business, so the owner can send customers one link instead of screenshots, and an admin dashboard for updating it without a developer.',
+  },
+  {
+    img: coffeeBean,
+    bg: '#E0B45C',
+    title: 'Stray Cafe',
+    subtitle: 'Godot · GDScript · Blender · Python',
+    desc: 'A 3D cafe game in progress. Building a playable prototype with an autonomous cat character and a coffee-making mechanic.',
   },
   {
     img: toGo,

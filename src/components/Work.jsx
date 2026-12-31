@@ -28,9 +28,8 @@ const Work = ({ onAddItem }) => {
           recently I worked on a digital banking platform used by real credit union members every day.
         </p>
         <p>
-          Outside of work I build my own projects, like Cardberry and Stray Cafe, and I am working through
-          a C++ project to sharpen my systems-level programming knowledge. I am always looking for the next
-          challenge that pushes me to think at a larger scale.
+          Outside of work I build my own projects, like Cardberry and Stray Cafe. I am always looking for
+          the next challenge that pushes me to think at a larger scale.
         </p>
       </div>
 
