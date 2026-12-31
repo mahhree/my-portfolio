@@ -51,7 +51,7 @@ export const skills = [
   { img: coffeeBean, name: 'TypeScript',   desc: '' },
   { img: muffin, name: 'Node.js & Python',  desc: '' },
   { img: tea, name: 'Agile / Scrum',      desc: '' },
-  { img: utensils, name: 'C++ & Java',  desc: '' },
+  { img: utensils, name: 'Java & SQL',  desc: '' },
   { img: whippedCream, name: 'Git',       desc: '' },
 
 ];
