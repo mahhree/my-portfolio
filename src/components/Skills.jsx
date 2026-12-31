@@ -12,7 +12,7 @@ const Skills = ({ activeSkills, onToggleSkill }) => {
       <p style={{ fontSize: 13, color: '#9B7B5A', marginBottom: 28 }}>
         Toggle the add-ons that matter to you.
       </p>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center' }}>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center', maxWidth: 1000, margin: '0 auto' }}>
         {skills.map((skill, i) => {
           const active = activeSkills.includes(skill.name);
           return (
@@ -38,7 +38,7 @@ const Skills = ({ activeSkills, onToggleSkill }) => {
                 width: 35,
                 height: 35,
                 borderRadius: '50%',
-                background: SKILL_COLORS[i],
+                background: SKILL_COLORS[i % SKILL_COLORS.length],
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',

@@ -47,13 +47,21 @@ export const SKILL_COLORS = [
 ];
 
 export const skills = [
-  { img: cake, name: 'React & Angular',   desc: '' },
-  { img: coffeeBean, name: 'TypeScript',   desc: '' },
-  { img: muffin, name: 'Node.js & Python',  desc: '' },
-  { img: tea, name: 'Agile / Scrum',      desc: '' },
-  { img: utensils, name: 'Java & SQL',  desc: '' },
-  { img: whippedCream, name: 'Git',       desc: '' },
-
+  { img: cake, name: 'React & Next.js' },
+  { img: hot, name: 'Angular' },
+  { img: coffeeBean, name: 'TypeScript & JavaScript' },
+  { img: muffin, name: 'Node.js' },
+  { img: iced, name: 'Python & FastAPI' },
+  { img: utensils, name: 'Java & SQL' },
+  { img: frap, name: 'HTML, CSS & Tailwind' },
+  { img: toGo, name: 'RESTful APIs' },
+  { img: whippedCream, name: 'Git & Bitbucket' },
+  { img: tea, name: 'GitHub Actions & Vercel' },
+  { img: cake, name: 'Docker & Kubernetes' },
+  { img: coffeeBean, name: 'Grafana' },
+  { img: muffin, name: 'Jira & Confluence' },
+  { img: tea, name: 'Agile / Scrum' },
+  { img: hot, name: 'Claude' },
 ];
 
 export const experience = [

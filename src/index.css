@@ -200,3 +200,34 @@ a {
     width: 100%;
   }
 }
+
+/* SKILLS MOBILE: compact chips so the longer list stays short */
+@media (max-width: 480px) {
+  #skills {
+    padding: 32px 12px !important;
+  }
+
+  #skills > div:last-child {
+    gap: 8px !important;
+  }
+
+  #skills button {
+    padding: 6px 12px 6px 8px !important;
+    gap: 6px !important;
+    font-size: 12px !important;
+  }
+
+  #skills button > div {
+    width: 28px !important;
+    height: 28px !important;
+  }
+
+  #skills button img {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  #skills button > span {
+    display: none;
+  }
+}
