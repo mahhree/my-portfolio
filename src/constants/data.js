@@ -60,7 +60,7 @@ export const skillGroups = [
     ],
   },
   {
-    title: 'Frameworks and APIs',
+    title: 'Frameworks, APIs and tools',
     skills: [
       { img: iced, name: 'Node.js' },
       { img: frap, name: 'React' },
@@ -69,22 +69,7 @@ export const skillGroups = [
       { img: coffeeBean, name: 'FastAPI' },
       { img: muffin, name: 'Tailwind CSS' },
       { img: tea, name: 'RESTful APIs' },
-    ],
-  },
-  {
-    title: 'Tools and practices',
-    skills: [
-      { img: utensils, name: 'Git' },
-      { img: whippedCream, name: 'Bitbucket' },
-      { img: hot, name: 'GitHub Actions' },
-      { img: iced, name: 'Vercel' },
-      { img: frap, name: 'Docker' },
-      { img: toGo, name: 'Kubernetes' },
-      { img: cake, name: 'Grafana' },
-      { img: coffeeBean, name: 'Jira' },
-      { img: muffin, name: 'Confluence' },
-      { img: tea, name: 'Agile / Scrum' },
-      { img: utensils, name: 'Claude' },
+      { img: hot, name: 'Claude' },
     ],
   },
 ];
