@@ -80,7 +80,7 @@ export const experience = [
         bg: '#A9C97C',
         title: 'Digital Banking Platform',
         subtitle: 'Angular · TypeScript · Node.js',
-        desc: 'Rebuilt and launched a full digital account opening and online banking experience, reducing manual internal workflows by ~50%.',
+        desc: 'Rebuilt and launched a full digital account opening and online banking experience, cutting manual internal workflows by half.',
       },
       {
         img: frap,
