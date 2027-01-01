@@ -46,32 +46,20 @@ export const SKILL_COLORS = [
   '#ededed',
 ];
 
-export const skillGroups = [
-  {
-    title: 'Languages',
-    skills: [
-      { img: cake, name: 'TypeScript' },
-      { img: coffeeBean, name: 'JavaScript' },
-      { img: muffin, name: 'Python' },
-      { img: tea, name: 'Java' },
-      { img: utensils, name: 'SQL' },
-      { img: whippedCream, name: 'HTML' },
-      { img: hot, name: 'CSS' },
-    ],
-  },
-  {
-    title: 'Frameworks, APIs and tools',
-    skills: [
-      { img: iced, name: 'Node.js' },
-      { img: frap, name: 'React' },
-      { img: toGo, name: 'Next.js' },
-      { img: cake, name: 'Angular' },
-      { img: coffeeBean, name: 'FastAPI' },
-      { img: muffin, name: 'Tailwind CSS' },
-      { img: tea, name: 'RESTful APIs' },
-      { img: hot, name: 'Claude' },
-    ],
-  },
+export const skills = [
+  { img: cake, name: 'TypeScript' },
+  { img: coffeeBean, name: 'JavaScript' },
+  { img: muffin, name: 'Python' },
+  { img: tea, name: 'Java' },
+  { img: utensils, name: 'SQL' },
+  { img: whippedCream, name: 'React' },
+  { img: hot, name: 'Next.js' },
+  { img: iced, name: 'Angular' },
+  { img: frap, name: 'Node.js' },
+  { img: toGo, name: 'FastAPI' },
+  { img: cake, name: 'Git' },
+  { img: coffeeBean, name: 'Agile / Scrum' },
+  { img: muffin, name: 'Claude' },
 ];
 
 export const experience = [
