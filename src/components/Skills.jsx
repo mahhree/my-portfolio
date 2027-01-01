@@ -13,7 +13,7 @@ const Skills = ({ activeSkills, onToggleSkill }) => {
         Toggle the add-ons that matter to you. Each adds {fmt(PRICES.skill)} to your tab.
       </p>
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 24, maxWidth: 860, margin: '0 auto' }}>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 24, maxWidth: 1000, margin: '0 auto' }}>
         {skillGroups.map((group) => (
           <div key={group.title}>
             <h3 style={{ fontSize: 14, fontWeight: 700, color: '#5C3D2E', marginBottom: 10 }}>
